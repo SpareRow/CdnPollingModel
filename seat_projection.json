@@ -1,30 +1,30 @@
 {
-  "as_of": "2026-11-23",
+  "as_of": "2026-11-30",
   "simulations": 10000,
   "majority": 172,
   "parties": {
     "LPC": {
-      "mean_seats": 215.6,
+      "mean_seats": 214.4,
       "low95": 192,
-      "high95": 239
+      "high95": 237
     },
     "CPC": {
-      "mean_seats": 93.0,
-      "low95": 72,
+      "mean_seats": 93.6,
+      "low95": 73,
       "high95": 115
     },
     "NDP": {
-      "mean_seats": 12.0,
-      "low95": 7,
+      "mean_seats": 12.5,
+      "low95": 8,
       "high95": 16
     },
     "BQ": {
       "mean_seats": 20.4,
-      "low95": 12,
+      "low95": 13,
       "high95": 26
     },
     "GPC": {
-      "mean_seats": 1.9,
+      "mean_seats": 2.1,
       "low95": 1,
       "high95": 3
     },
